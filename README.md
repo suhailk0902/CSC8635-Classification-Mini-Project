@@ -38,7 +38,7 @@ This marking scheme will be applied separately to each mini-project, each accoun
 
 Some help for good marks:
 - Split your work up into separate code blocks to help the reader understand what you have done.
-- Provide text blocks, between code blocks, which help expalin what your code blocks are doing.
+- Provide text blocks, between code blocks, which help explain what your code blocks are doing.
 - It's not just about applying the first pipeline you find and using default hyperparameters but trying different pipelines and optimising the hyperparameters.
 - We expect the solutions that you use to be based on the machine learning techniques you have been taught in the lectures/practicals.
 - Note there are marks for presentation, so think about this both for the code, outputs and text you write.
