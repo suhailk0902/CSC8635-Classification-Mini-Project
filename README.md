@@ -1,5 +1,4 @@
 # CSC8635-Classification-Mini-Project
-This document specifies the requirement for two mini-projects which go more deeply into different aspects of the module's content. You have to follow **ALL** of these requirements in both mini-projects. For additional details, please refer to the [Assessment Information](https://ncl.instructure.com/courses/74493/modules#module_553035) page available on Canvas.
 
 The learning objectives of this assignment are:
 1. To learn about the design of machine learning analysis pipelines
