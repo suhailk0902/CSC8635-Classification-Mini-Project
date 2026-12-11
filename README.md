@@ -44,4 +44,4 @@ Some help for good marks:
 - Note there are marks for presentation, so think about this both for the code, outputs and text you write.
 
 
-Now firstly, perform Exploratory Data Analysis
+Now firstly, perform Exploratory Data Analysis. EDA shall be performed on the dataset provided and results shall be displayed effectively.
