@@ -44,5 +44,3 @@ Some help for good marks:
 
 
 Now firstly, perform Exploratory Data Analysis
-
-Testing Git Commit from VS Code
