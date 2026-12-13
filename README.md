@@ -7,7 +7,7 @@ The learning objectives of this assignment are:
 4. To critically evaluate the performance of the designed machine learning pipelines
 5. To learn and practice the skills of reporting machine learning experiments
 
-For this coursework you will be provided with two different datasets:
+You will be provided with two different datasets:
 1. A tabular dataset, defined as a classification problem
 2. A tabular dataset, defined as a regression problem
 
